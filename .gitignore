@@ -1,0 +1,14 @@
+node_modules/
+*.srt
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.mp4
+*.mkv
+*.avi
+*.mov
+whisper_script_*.py
+

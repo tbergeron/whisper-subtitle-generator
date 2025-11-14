@@ -1,0 +1,14 @@
+{
+  "name": "whisper-subtitle-generator",
+  "version": "1.0.0",
+  "description": "Generate SRT subtitles from video files using faster-whisper",
+  "main": "generate-subtitles.js",
+  "scripts": {
+    "start": "node generate-subtitles.js"
+  },
+  "keywords": ["whisper", "subtitles", "srt", "video"],
+  "author": "",
+  "license": "MIT",
+  "type": "module"
+}
+
